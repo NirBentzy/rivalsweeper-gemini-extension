@@ -1,0 +1,28 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "rivalsweeper",
+  "displayName": "RivalSweeper Signals",
+  "description": "Competitive intelligence for ecommerce brands: competitor moves, promotions, prices, ads and AI-readiness from RivalSweeper, with OAuth sign-in.",
+  "version": "1.0.0",
+  "logo": "assets/rivalsweeper-logo.svg",
+  "author": {
+    "name": "RivalSweeper",
+    "url": "https://www.rivalsweeper.com"
+  },
+  "homepage": "https://www.rivalsweeper.com/features/rivalsweeper-mcp#for-gemini",
+  "repository": "https://github.com/NirBentzy/rivalsweeper-gemini-extension",
+  "license": "MIT",
+  "suggestedPrompts": [
+    "What did my competitors change this week?",
+    "Which promotions and coupons are my rivals running right now?",
+    "Compare my AI-readiness score with my closest competitors."
+  ],
+  "keywords": [
+    "competitive-intelligence",
+    "ecommerce",
+    "mcp",
+    "competitor-monitoring",
+    "pricing",
+    "promotions"
+  ]
+}

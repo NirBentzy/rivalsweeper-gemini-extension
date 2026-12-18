@@ -1,0 +1,14 @@
+{
+  "name": "rivalsweeper",
+  "version": "1.0.0",
+  "description": "RivalSweeper Signals: competitive intelligence for ecommerce brands. Competitor moves, promotions, prices, ads, news and AI-readiness, over MCP with OAuth sign-in.",
+  "mcpServers": {
+    "rivalsweeper": {
+      "url": "https://mcp.rivalsweeper.com/mcp",
+      "type": "http",
+      "description": "RivalSweeper Signals MCP server (Streamable HTTP, OAuth 2.1). Sign in with /mcp auth rivalsweeper.",
+      "timeout": 120000
+    }
+  },
+  "contextFileName": "GEMINI.md"
+}
